@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+@font-face {
+    font-family: 'Muller'; 
+    src: url(MullerDemo-Thin.otf); 
+}
+@font-face {
+    font-family: 'MullerBold'; 
+    src: url(MullerDemo-ExtraBold.otf); 
+}
+.body{
+    width: 1512px;
+    height: 4766px;
+    background-color: #1E0C00;
+}
+.header{
+    width: 1367px;
+    height: 882px;
+    position: absolute;
+    top: 35px;
+    left: 130px;
+}
+.p1{
+    width: 162px;
+    height: 37px;
+    font-family: MullerBold;
+    font-size: 34.06px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+    background-image: linear-gradient(261.69deg, #FF6432 12.12%, #FFA228 86.72%); 
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent; 
+}
